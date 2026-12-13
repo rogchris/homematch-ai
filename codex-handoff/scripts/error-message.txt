@@ -1,0 +1,12 @@
+{{ [
+  "🚨 HomeMatch AI – Systemfehler",
+  "",
+  "Workflow: " + ($json.workflow?.name ?? "Unbekannt"),
+  "Node: " + ($json.execution?.lastNodeExecuted ?? "Unbekannt"),
+  "Fehler: " + ($json.execution?.error?.message ?? $json.trigger?.error?.message ?? "Unbekannt"),
+  "",
+  "Zeit: " + $now.toFormat("dd.MM.yyyy HH:mm:ss"),
+  "",
+  "Bitte n8n überprüfen.",
+  $json.execution?.url ?? ""
+].join("\n") }}
