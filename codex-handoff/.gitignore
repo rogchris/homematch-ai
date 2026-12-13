@@ -1,0 +1,6 @@
+private-n8n-export/
+*.sqlite*
+.env
+.env.*
+!.env.example
+raw-exports/
